@@ -292,7 +292,7 @@ window.SECTIONS = [
    {
     "type": "learn",
     "title": "Statement Writing Workshop",
-    "say": "Welcome to the Statement Writing Workshop, hosted by the St Andrew South Criminal Investigation Branch. This guided tutorial covers the five part structure of a witness statement.",
+    "say": "Welcome to the Statement Writing Workshop, hosted by the Area Four Headquarters Criminal Investigation Branch. This guided tutorial covers the five part structure of a witness statement.",
     "blocks": [
      {
       "k": "cover"
@@ -302,12 +302,12 @@ window.SECTIONS = [
    {
     "type": "learn",
     "title": "Meet your presenter",
-    "say": "My name is Detective Sergeant Dalton Morgan. I have served in the Jamaica Constabulary Force for over a decade, and I will be your presenter for this workshop.",
+    "say": "I am Detective Sergeant Dalton Morgan. I have served in the Jamaica Constabulary Force for over two decades in criminal investigations, and I will be your presenter for this workshop.",
     "blocks": [
      {
       "k": "presenter",
       "name": "Detective Sergeant Dalton Morgan",
-      "text": "A Detective Sergeant serving in the Jamaica Constabulary Force (JCF) for over a decade."
+      "text": "A Detective Sergeant who has served in the Jamaica Constabulary Force (JCF) for over two decades in criminal investigations."
      }
     ]
    },
@@ -2586,7 +2586,7 @@ function block(b) {
     case 'ex': return h('div', { class: 'ex' }, h('span', { class: 'label', text: 'Example' }), h('p', { text: b.text }));
     case 'hook': return h('div', { class: 'hook' }, h('span', { class: 'label', text: 'Memory hook' }), h('p', { text: b.text }));
     case 'note': return h('div', { class: 'note' }, h('b', { text: 'Note. ' }), b.text);
-    case 'cover': return h('div', { class: 'covercard' }, h('div', { class: 'covertext' }, h('span', { class: 'label', text: 'Guided tutorial' }), h('p', { class: 'org', text: 'St Andrew South Criminal Investigation Branch' }), h('p', { class: 'cvt', text: 'Statement Writing Workshop' }), h('p', { class: 'cvs', text: 'The 5 Part Structure' }), h('p', { class: 'pres', text: 'Presenter: Detective Sergeant Dalton Morgan' })), h('div', { class: 'crest' }, h('img', { src: IMG.crest, alt: 'Crest of the Jamaica Constabulary Force' })));
+    case 'cover': return h('div', { class: 'covercard' }, h('div', { class: 'covertext' }, h('span', { class: 'label', text: 'Guided tutorial' }), h('p', { class: 'org', text: 'Area Four Headquarters Criminal Investigation Branch' }), h('p', { class: 'cvt', text: 'Statement Writing Workshop' }), h('p', { class: 'cvs', text: 'The 5 Part Structure' }), h('p', { class: 'pres', text: 'Presenter: Detective Sergeant Dalton Morgan' })), h('div', { class: 'crest' }, h('img', { src: IMG.crest, alt: 'Crest of the Jamaica Constabulary Force' })));
     case 'presenter': return h('div', { class: 'presenter' }, h('img', { src: IMG.photo, alt: 'Detective Sergeant Dalton Morgan, the presenter, standing in an office in a dark suit and red tie' }), h('div', null, h('p', { class: 'pname', text: b.name }), h('p', { class: 'plain', text: b.text })));
     case 'marks': return h('div', { class: 'stack' }, h('div', { class: 'marklist' }, markChip('tick', 'right first time'), markChip('gap', 'right on the second go'), markChip('retry', 'missed it, so review the step and try again')), h('div', { class: 'card def' }, h('span', { class: 'label', text: 'If you feel overwhelmed' }), h('p', { text: 'Press the pause button at the top. Breathe in for 4, hold for 4, out for 6. Then carry on when you are ready.' })));
     case 'quote': return h('div', { class: 'quote', text: b.text });
